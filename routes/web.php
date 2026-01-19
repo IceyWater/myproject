@@ -39,6 +39,6 @@ Route::post('/student/store', function () {
     return redirect('/students')->with('success', 'Student added successfully!');
 });
 
-Route::post('/student/{id}/update', function ($id) {
+Route::put('/student/{id}/update', function ($id) {
     return redirect('/students')->with('success', 'Student updated successfully!');
 });

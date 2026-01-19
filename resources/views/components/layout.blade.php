@@ -18,7 +18,7 @@
                 <ul class="flex space-x-6">
                     <li><a href="{{ url('/') }}" class="hover:text-blue-500 font-medium">Home</a></li>
                     <li><a href="{{ url('/students') }}" class="hover:text-blue-500 font-medium">Students</a></li>
-                    <li><a href="{{ url('/student/create') }}" class="hover:text-blue-500 font-medium">Add Student</a>
+                    <li><a hsref="{{ url('/student/create') }}" class="hover:text-blue-500 font-medium">Add Student</a>
                     </li>
                 </ul>
             </nav>
